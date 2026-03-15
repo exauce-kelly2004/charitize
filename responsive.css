@@ -1,0 +1,218 @@
+/* Responsive Styles for Charitize Platform */
+/* Global responsive variables and utilities */
+
+/* Poppins font used across the platform */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body, input, textarea, select, button {
+    font-family: 'Poppins', sans-serif;
+}
+
+
+:root {
+    --primary-red: #dc3545;
+    --dark-black: #343a40;
+    --light-white: #ffffff;
+}
+
+/* Base responsive utilities */
+@media (max-width: 768px) {
+    /* Navigation */
+    .navbar-brand {
+        font-size: 1.2rem;
+    }
+
+    /* Cards */
+    .card-title {
+        font-size: 1.1rem;
+    }
+
+    .card-body {
+        padding: 1rem;
+    }
+
+    /* Buttons */
+    .btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .btn-lg {
+        padding: 0.5rem 1rem;
+        font-size: 1rem;
+    }
+
+    /* Forms */
+    .form-group {
+        margin-bottom: 1rem;
+    }
+
+    /* Tables */
+    .table-responsive {
+        font-size: 0.9rem;
+    }
+
+    .btn-sm {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.875rem;
+    }
+
+    /* AdminLTE specific */
+    .content-wrapper {
+        margin-left: 0;
+    }
+
+    .main-sidebar {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease;
+    }
+
+    .main-sidebar.show {
+        transform: translateX(0);
+    }
+
+    /* Images */
+    .card-img-top {
+        height: 120px !important;
+    }
+
+    .current-logo,
+    .current-image {
+        max-width: 150px;
+        max-height: 100px;
+    }
+}
+
+@media (max-width: 576px) {
+    /* Extra small screens */
+    .display-4 {
+        font-size: 2rem;
+    }
+
+    .lead {
+        font-size: 1rem;
+    }
+
+    /* Full width buttons on mobile */
+    .btn {
+        width: 100%;
+        margin-bottom: 0.5rem;
+    }
+
+    /* Cards */
+    .col-12.col-sm-6.col-lg-4,
+    .col-md-4 {
+        margin-bottom: 1rem;
+    }
+
+    /* Forms */
+    .card-body {
+        padding: 1rem;
+    }
+
+    /* Tables */
+    .table-responsive {
+        font-size: 0.8rem;
+    }
+
+    .d-inline {
+        display: block !important;
+        margin-bottom: 0.25rem;
+    }
+
+    .btn-sm {
+        padding: 0.2rem 0.4rem;
+        font-size: 0.75rem;
+    }
+
+    /* Login/Register boxes */
+    .login-box,
+    .register-box {
+        margin: 0.5rem;
+        box-shadow: none;
+        border-radius: 0;
+    }
+
+    /* Modals */
+    .modal-dialog {
+        margin: 0.5rem;
+    }
+
+    /* Hero section */
+    .hero-section {
+        padding: 2rem 0;
+        min-height: auto;
+    }
+
+    /* Grid adjustments */
+    .col-md-6 {
+        margin-bottom: 1rem;
+    }
+
+    .col-md-8 {
+        padding-bottom: 2rem;
+    }
+
+    .col-md-4 {
+        margin-bottom: 1rem;
+    }
+
+    /* Sidebar adjustments */
+    .row .col-md-6 {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
+
+/* Touch-friendly interactions */
+@media (hover: none) and (pointer: coarse) {
+    /* Larger touch targets for mobile */
+    .btn {
+        min-height: 44px;
+        padding: 0.75rem 1rem;
+    }
+
+    .nav-link {
+        padding: 0.75rem 1rem;
+    }
+
+    /* Better spacing for touch */
+    .card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Print styles */
+@media print {
+    .btn,
+    .navbar,
+    .sidebar,
+    .no-print {
+        display: none !important;
+    }
+
+    .card {
+        border: 1px solid #000;
+        break-inside: avoid;
+    }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    :root {
+        --primary-red: #ff0000;
+        --dark-black: #000000;
+        --light-white: #ffffff;
+    }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
